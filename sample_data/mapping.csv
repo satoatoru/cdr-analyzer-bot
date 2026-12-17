@@ -1,0 +1,9 @@
+Agent,Team,Group,asterisk,hosted_pbx,generic_csv,summary
+Anna Kovalenko,Sales,North,1001,,,
+Ivan Melnyk,Sales,North,1002,,3002,
+Olena Shevchuk,Sales,South,,2001,,
+Petro Bondar,Sales,South,,2002,,
+Maria Tkachenko,Support,North,1005,,,
+Dmytro Lysenko,Support,West,,,,AG-01
+Sofia Moroz,Support,West,,,3003,
+Andrii Savchenko,Support,West,1008,,,AG-02
