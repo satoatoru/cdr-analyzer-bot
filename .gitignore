@@ -1,0 +1,11 @@
+.env
+data/
+credentials/
+*service_account*.json
+*credentials*.json
+whitelist.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
